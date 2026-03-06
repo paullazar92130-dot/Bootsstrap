@@ -1,0 +1,121 @@
+body{
+  background-color:#111;
+  color:white;
+  font-family:Arial, Helvetica, sans-serif;
+}
+.sidebar{
+  min-height:100vh;
+  background:#000;
+}
+.logo{
+  color:#e50914;
+  font-size:28px;
+  font-weight:bold;
+}
+.sidebar .nav-link,
+.mobile-menu .nav-link{
+  color:#ddd;
+  border-radius:8px;
+  margin-bottom:8px;
+  padding:10px 12px;
+}
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active,
+.mobile-menu .nav-link:hover,
+.mobile-menu .nav-link.active{
+  background:#222;
+  color:#fff;
+}
+.main-content{
+  padding:24px;
+}
+.hero{
+  background:linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80') center/cover;
+  border-radius:12px;
+  min-height:280px;
+  display:flex;
+  align-items:center;
+  padding:30px;
+  margin-bottom:30px;
+}
+.card{
+  background:#1b1b1b;
+  color:white;
+  border:none;
+}
+.card img{
+  height:360px;
+  object-fit:cover;
+}
+.price-box{
+  background:#1b1b1b;
+  border-radius:12px;
+  padding:20px;
+  height:100%;
+}
+.form-control, .form-control:focus, .form-select, .form-select:focus{
+  background:#1b1b1b;
+  color:white;
+  border:1px solid #333;
+  box-shadow:none;
+}
+.form-control::placeholder,
+textarea.form-control::placeholder{
+  color:#aaa;
+}
+.footer-side{
+  color:#999;
+  font-size:14px;
+}
+.contact-box{
+  background:#1b1b1b;
+  border-radius:12px;
+  padding:20px;
+}
+.top-search{
+  max-width:260px;
+}
+.mobile-navbar{
+  background:#000;
+  border-bottom:1px solid #222;
+}
+.mobile-navbar .navbar-brand{
+  color:#e50914;
+  font-weight:bold;
+}
+.mobile-navbar .navbar-toggler{
+  border-color:#444;
+}
+.mobile-navbar .navbar-toggler-icon{
+  filter:invert(1);
+}
+.mobile-menu{
+  background:#000;
+}
+
+@media (max-width: 991.98px){
+  .main-content{padding:20px;}
+}
+
+@media (max-width: 767.98px){
+  .main-content{padding:16px;}
+  .page-head{
+    flex-direction:column;
+    align-items:stretch !important;
+    gap:12px;
+  }
+  .top-search{
+    max-width:100%;
+    width:100%;
+  }
+  .hero{
+    min-height:auto;
+    padding:20px;
+  }
+  .card img{height:260px;}
+}
+
+@media (max-width: 575.98px){
+  .hero h2{font-size:1.6rem;}
+  .card img{height:220px;}
+}
