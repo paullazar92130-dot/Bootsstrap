@@ -1,54 +1,107 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NetStream - Contact</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <nav class="navbar navbar-expand-md mobile-navbar d-md-none"><div class="container-fluid"><a class="navbar-brand" href="index.html">NetStream</a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu"><span class="navbar-toggler-icon"></span></button></div></nav>
-  <div class="collapse mobile-menu d-md-none" id="mobileMenu"><div class="p-3"><a class="nav-link" href="index.html">Accueil</a><a class="nav-link" href="films.html">Films</a><a class="nav-link" href="series.html">Séries</a><a class="nav-link active" href="contact.html">Contact</a></div></div>
-
-  <div class="container-fluid"><div class="row g-0">
-    <div class="col-md-3 col-lg-2 sidebar d-none d-md-flex flex-column p-3">
-      <div class="logo mb-4">NetStream</div>
-      <nav class="nav flex-column mb-4">
-        <a class="nav-link" href="index.html"><i class="bi bi-house me-2"></i>Accueil</a>
-        <a class="nav-link" href="films.html"><i class="bi bi-film me-2"></i>Films</a>
-        <a class="nav-link" href="series.html"><i class="bi bi-tv me-2"></i>Séries</a>
-        <a class="nav-link active" href="contact.html"><i class="bi bi-envelope me-2"></i>Contact</a>
-      </nav>
-      <div class="mt-auto footer-side">© 2026 NetStream</div>
-    </div>
-
-    <div class="col-12 col-md-9 col-lg-10 main-content">
-      <h1 class="h3 mb-4">Contact</h1>
-      <div class="row g-4">
-        <div class="col-12 col-lg-8">
-          <div class="contact-box">
-            <form>
-              <div class="mb-3"><label class="form-label">Nom</label><input type="text" class="form-control" placeholder="Votre nom"></div>
-              <div class="mb-3"><label class="form-label">Email</label><input type="email" class="form-control" placeholder="Votre email"></div>
-              <div class="mb-3"><label class="form-label">Sujet</label><select class="form-select"><option>Question</option><option>Abonnement</option><option>Support</option></select></div>
-              <div class="mb-3"><label class="form-label">Message</label><textarea class="form-control" rows="5" placeholder="Votre message"></textarea></div>
-              <button type="submit" class="btn btn-danger w-100">Envoyer</button>
-            </form>
-          </div>
-        </div>
-        <div class="col-12 col-lg-4">
-          <div class="contact-box h-100">
-            <h2 class="h5">Informations</h2>
-            <p class="mb-2"><i class="bi bi-envelope me-2"></i>contact@netstream.fr</p>
-            <p class="mb-2"><i class="bi bi-telephone me-2"></i>01 23 45 67 89</p>
-            <p class="mb-0"><i class="bi bi-geo-alt me-2"></i>Paris, France</p>
-          </div>
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>NetStream - Contact</title>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+      <div class="mobile-topbar d-lg-none">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+          <a href="index.html" class="brand">NetStream</a>
+          <button class="btn btn-danger" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+            <i class="bi bi-list"></i>
+          </button>
         </div>
       </div>
+
+      <div class="offcanvas offcanvas-start bg-black text-white d-lg-none" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header border-bottom border-secondary">
+          <h5 class="offcanvas-title brand m-0">NetStream</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+          <nav class="menu-links">
+            <a href="index.html" class=""><i class="bi bi-house-door"></i> Accueil</a>
+            <a href="films.html" class=""><i class="bi bi-film"></i> Films</a>
+            <a href="series.html" class=""><i class="bi bi-tv"></i> Séries</a>
+            <a href="abonnements.html" class=""><i class="bi bi-credit-card"></i> Abonnements</a>
+            <a href="paiement.html" class=""><i class="bi bi-wallet2"></i> Paiement</a>
+            <a href="contact.html" class="active"><i class="bi bi-envelope"></i> Contact</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="site-layout">
+        <aside class="sidebar d-none d-lg-flex">
+          <div>
+            <a href="index.html" class="brand brand-desktop">NetStream</a>
+            <nav class="menu-links mt-4">
+              <a href="index.html" class=""><i class="bi bi-house-door"></i> Accueil</a>
+            <a href="films.html" class=""><i class="bi bi-film"></i> Films</a>
+            <a href="series.html" class=""><i class="bi bi-tv"></i> Séries</a>
+            <a href="abonnements.html" class=""><i class="bi bi-credit-card"></i> Abonnements</a>
+            <a href="paiement.html" class=""><i class="bi bi-wallet2"></i> Paiement</a>
+            <a href="contact.html" class="active"><i class="bi bi-envelope"></i> Contact</a>
+            </nav>
+          </div>
+          <div class="sidebar-card">
+            <h6 class="mb-2">Navigation</h6>
+            <p class="small text-light-emphasis mb-0">Site enrichi avec une animation de sélection et une page de paiement.</p>
+          </div>
+        </aside>
+
+        <main class="content-area">
+          <div class="container-fluid">
+
+<div class="section-head mb-4">
+  <h1>Contact</h1>
+  <p>Un formulaire propre, responsive et sans fautes.</p>
+</div>
+
+<div class="row g-4">
+  <div class="col-12 col-xl-7">
+    <div class="info-panel">
+      <h2 class="h4 mb-3">Envoyer un message</h2>
+      <form>
+        <div class="row g-3">
+          <div class="col-12 col-md-6"><label class="form-label">Nom</label><input type="text" class="form-control" placeholder="Votre nom"></div>
+          <div class="col-12 col-md-6"><label class="form-label">Prénom</label><input type="text" class="form-control" placeholder="Votre prénom"></div>
+          <div class="col-12 col-md-6"><label class="form-label">E-mail</label><input type="email" class="form-control" placeholder="Votre e-mail"></div>
+          <div class="col-12 col-md-6"><label class="form-label">Téléphone</label><input type="text" class="form-control" placeholder="Votre téléphone"></div>
+          <div class="col-12"><label class="form-label">Sujet</label><select class="form-select"><option>Question générale</option><option>Abonnement</option><option>Support technique</option><option>Problème de lecture</option></select></div>
+          <div class="col-12"><label class="form-label">Message</label><textarea class="form-control" rows="6" placeholder="Écrivez votre message"></textarea></div>
+          <div class="col-12"><button class="btn btn-danger w-100" type="submit">Envoyer</button></div>
+        </div>
+      </form>
     </div>
-  </div></div>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+  </div>
+
+  <div class="col-12 col-xl-5">
+    <div class="info-panel mb-4">
+      <h2 class="h4">Informations</h2>
+      <p><i class="bi bi-envelope me-2 text-danger"></i>contact@netstream.fr</p>
+      <p><i class="bi bi-telephone me-2 text-danger"></i>01 23 45 67 89</p>
+      <p class="mb-0"><i class="bi bi-geo-alt me-2 text-danger"></i>Paris, France</p>
+    </div>
+
+    <div class="info-panel">
+      <h2 class="h4">FAQ</h2>
+      <div class="faq-item"><h3>Le site fonctionne-t-il sur mobile ?</h3><p>Oui, le menu passe en offcanvas et les colonnes s'adaptent.</p></div>
+      <div class="faq-item"><h3>Puis-je changer d'offre ?</h3><p>Oui, depuis votre espace client.</p></div>
+      <div class="faq-item"><h3>Comment contacter le support ?</h3><p>Par e-mail, téléphone ou formulaire.</p></div>
+    </div>
+  </div>
+</div>
+
+          </div>
+        </main>
+      </div>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    </body>
+    </html>

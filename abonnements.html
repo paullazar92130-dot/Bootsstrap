@@ -1,0 +1,150 @@
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>NetStream - Abonnements</title>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+      <div class="mobile-topbar d-lg-none">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+          <a href="index.html" class="brand">NetStream</a>
+          <button class="btn btn-danger" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="offcanvas offcanvas-start bg-black text-white d-lg-none" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header border-bottom border-secondary">
+          <h5 class="offcanvas-title brand m-0">NetStream</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+          <nav class="menu-links">
+            <a href="index.html" class=""><i class="bi bi-house-door"></i> Accueil</a>
+            <a href="films.html" class=""><i class="bi bi-film"></i> Films</a>
+            <a href="series.html" class=""><i class="bi bi-tv"></i> Séries</a>
+            <a href="abonnements.html" class="active"><i class="bi bi-credit-card"></i> Abonnements</a>
+            <a href="paiement.html" class=""><i class="bi bi-wallet2"></i> Paiement</a>
+            <a href="contact.html" class=""><i class="bi bi-envelope"></i> Contact</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="site-layout">
+        <aside class="sidebar d-none d-lg-flex">
+          <div>
+            <a href="index.html" class="brand brand-desktop">NetStream</a>
+            <nav class="menu-links mt-4">
+              <a href="index.html" class=""><i class="bi bi-house-door"></i> Accueil</a>
+            <a href="films.html" class=""><i class="bi bi-film"></i> Films</a>
+            <a href="series.html" class=""><i class="bi bi-tv"></i> Séries</a>
+            <a href="abonnements.html" class="active"><i class="bi bi-credit-card"></i> Abonnements</a>
+            <a href="paiement.html" class=""><i class="bi bi-wallet2"></i> Paiement</a>
+            <a href="contact.html" class=""><i class="bi bi-envelope"></i> Contact</a>
+            </nav>
+          </div>
+          <div class="sidebar-card">
+            <h6 class="mb-2">Navigation</h6>
+            <p class="small text-light-emphasis mb-0">Site enrichi avec une animation de sélection et une page de paiement.</p>
+          </div>
+        </aside>
+
+        <main class="content-area">
+          <div class="container-fluid">
+
+<div class="section-head mb-4">
+  <h1>Abonnements</h1>
+  <p>Cliquez sur une offre pour voir une animation de sélection puis accéder au paiement.</p>
+</div>
+
+<div class="row g-4 mb-4" id="plans">
+  <div class="col-12 col-md-6 col-xl-4">
+    <div class="info-panel plan-card" data-plan="Essentiel" data-price="5,99 €">
+      <h3>Essentiel</h3>
+      <div class="price">5,99 €</div>
+      <ul>
+        <li>1 écran à la fois</li>
+        <li>Qualité HD</li>
+        <li>Accès au catalogue complet</li>
+        <li>Profil simple</li>
+      </ul>
+      <button class="btn btn-outline-light w-100 choose-plan">Choisir Essentiel</button>
+      <div class="plan-check"><i class="bi bi-check-circle-fill"></i> Offre sélectionnée</div>
+    </div>
+  </div>
+  <div class="col-12 col-md-6 col-xl-4">
+    <div class="info-panel featured plan-card" data-plan="Standard" data-price="9,99 €">
+      <span class="badge text-bg-danger mb-3">Recommandé</span>
+      <h3>Standard</h3>
+      <div class="price">9,99 €</div>
+      <ul>
+        <li>2 écrans à la fois</li>
+        <li>Qualité Full HD</li>
+        <li>Téléchargement hors ligne</li>
+        <li>Profils multiples</li>
+      </ul>
+      <button class="btn btn-danger w-100 choose-plan">Choisir Standard</button>
+      <div class="plan-check"><i class="bi bi-check-circle-fill"></i> Offre sélectionnée</div>
+    </div>
+  </div>
+  <div class="col-12 col-md-6 col-xl-4">
+    <div class="info-panel plan-card" data-plan="Premium" data-price="13,99 €">
+      <h3>Premium</h3>
+      <div class="price">13,99 €</div>
+      <ul>
+        <li>4 écrans à la fois</li>
+        <li>Qualité Ultra HD / 4K</li>
+        <li>Audio immersif</li>
+        <li>Profils avancés</li>
+      </ul>
+      <button class="btn btn-outline-light w-100 choose-plan">Choisir Premium</button>
+      <div class="plan-check"><i class="bi bi-check-circle-fill"></i> Offre sélectionnée</div>
+    </div>
+  </div>
+</div>
+
+<div class="selection-box" id="selectionBox">
+  <div class="selection-content">
+    <i class="bi bi-stars text-danger"></i>
+    <h2 id="selectedPlanTitle">Aucune offre sélectionnée</h2>
+    <p id="selectedPlanText">Choisissez une offre pour afficher l'animation et préparer le paiement.</p>
+    <a href="paiement.html" class="btn btn-danger disabled-link" id="paymentLink">Continuer vers le paiement</a>
+  </div>
+</div>
+
+          </div>
+        </main>
+      </div>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+const planCards = document.querySelectorAll('.plan-card');
+const title = document.getElementById('selectedPlanTitle');
+const text = document.getElementById('selectedPlanText');
+const paymentLink = document.getElementById('paymentLink');
+
+planCards.forEach((card) => {
+  const button = card.querySelector('.choose-plan');
+  button.addEventListener('click', function(){
+    planCards.forEach((c) => c.classList.remove('selected'));
+    card.classList.add('selected');
+
+    const plan = card.dataset.plan;
+    const price = card.dataset.price;
+
+    title.textContent = plan + ' sélectionné';
+    text.textContent = 'Vous avez choisi l\'offre ' + plan + ' au prix de ' + price + '. Cliquez ci-dessous pour accéder à la page de paiement.';
+    paymentLink.classList.remove('disabled-link');
+    paymentLink.href = 'paiement.html?plan=' + encodeURIComponent(plan) + '&prix=' + encodeURIComponent(price);
+  });
+});
+</script>
+
+    </body>
+    </html>

@@ -1,41 +1,82 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NetStream - Films</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <nav class="navbar navbar-expand-md mobile-navbar d-md-none"><div class="container-fluid"><a class="navbar-brand" href="index.html">NetStream</a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu"><span class="navbar-toggler-icon"></span></button></div></nav>
-  <div class="collapse mobile-menu d-md-none" id="mobileMenu"><div class="p-3"><a class="nav-link" href="index.html">Accueil</a><a class="nav-link active" href="films.html">Films</a><a class="nav-link" href="series.html">Séries</a><a class="nav-link" href="contact.html">Contact</a></div></div>
-
-  <div class="container-fluid"><div class="row g-0">
-    <div class="col-md-3 col-lg-2 sidebar d-none d-md-flex flex-column p-3">
-      <div class="logo mb-4">NetStream</div>
-      <nav class="nav flex-column mb-4">
-        <a class="nav-link" href="index.html"><i class="bi bi-house me-2"></i>Accueil</a>
-        <a class="nav-link active" href="films.html"><i class="bi bi-film me-2"></i>Films</a>
-        <a class="nav-link" href="series.html"><i class="bi bi-tv me-2"></i>Séries</a>
-        <a class="nav-link" href="contact.html"><i class="bi bi-envelope me-2"></i>Contact</a>
-      </nav>
-      <div class="mt-auto footer-side">© 2026 NetStream</div>
-    </div>
-
-    <div class="col-12 col-md-9 col-lg-10 main-content">
-      <h1 class="h3 mb-4">Films</h1>
-      <div class="row g-4">
-        <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100"><img src="https://image.tmdb.org/t/p/w500/5KCVkau1HEl7ZzfPsKAPM0sMiKc.jpg" class="card-img-top" alt="Interstellar"><div class="card-body"><h5 class="card-title">Interstellar</h5><p class="card-text">2014 • Science-fiction</p></div></div></div>
-        <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100"><img src="https://image.tmdb.org/t/p/w500/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg" class="card-img-top" alt="Inception"><div class="card-body"><h5 class="card-title">Inception</h5><p class="card-text">2010 • Thriller</p></div></div></div>
-        <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100"><img src="https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg" class="card-img-top" alt="The Matrix"><div class="card-body"><h5 class="card-title">The Matrix</h5><p class="card-text">1999 • Science-fiction</p></div></div></div>
-        <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100"><img src="https://image.tmdb.org/t/p/w500/8c4a8kE7PizaGQQnditMmI1xbRp.jpg" class="card-img-top" alt="Oppenheimer"><div class="card-body"><h5 class="card-title">Oppenheimer</h5><p class="card-text">2023 • Biopic</p></div></div></div>
-        <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100"><img src="https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg" class="card-img-top" alt="Dune"><div class="card-body"><h5 class="card-title">Dune</h5><p class="card-text">2021 • Aventure</p></div></div></div>
-        <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100"><img src="https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg" class="card-img-top" alt="Avatar: The Way of Water"><div class="card-body"><h5 class="card-title">Avatar: The Way of Water</h5><p class="card-text">2022 • Fantastique</p></div></div></div>
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>NetStream - Films</title>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+      <div class="mobile-topbar d-lg-none">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+          <a href="index.html" class="brand">NetStream</a>
+          <button class="btn btn-danger" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
       </div>
-    </div>
-  </div></div>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+
+      <div class="offcanvas offcanvas-start bg-black text-white d-lg-none" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header border-bottom border-secondary">
+          <h5 class="offcanvas-title brand m-0">NetStream</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+          <nav class="menu-links">
+            <a href="index.html" class=""><i class="bi bi-house-door"></i> Accueil</a>
+            <a href="films.html" class="active"><i class="bi bi-film"></i> Films</a>
+            <a href="series.html" class=""><i class="bi bi-tv"></i> Séries</a>
+            <a href="abonnements.html" class=""><i class="bi bi-credit-card"></i> Abonnements</a>
+            <a href="paiement.html" class=""><i class="bi bi-wallet2"></i> Paiement</a>
+            <a href="contact.html" class=""><i class="bi bi-envelope"></i> Contact</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="site-layout">
+        <aside class="sidebar d-none d-lg-flex">
+          <div>
+            <a href="index.html" class="brand brand-desktop">NetStream</a>
+            <nav class="menu-links mt-4">
+              <a href="index.html" class=""><i class="bi bi-house-door"></i> Accueil</a>
+            <a href="films.html" class="active"><i class="bi bi-film"></i> Films</a>
+            <a href="series.html" class=""><i class="bi bi-tv"></i> Séries</a>
+            <a href="abonnements.html" class=""><i class="bi bi-credit-card"></i> Abonnements</a>
+            <a href="paiement.html" class=""><i class="bi bi-wallet2"></i> Paiement</a>
+            <a href="contact.html" class=""><i class="bi bi-envelope"></i> Contact</a>
+            </nav>
+          </div>
+          <div class="sidebar-card">
+            <h6 class="mb-2">Navigation</h6>
+            <p class="small text-light-emphasis mb-0">Site enrichi avec une animation de sélection et une page de paiement.</p>
+          </div>
+        </aside>
+
+        <main class="content-area">
+          <div class="container-fluid">
+
+<div class="section-head mb-4">
+  <h1>Films</h1>
+  <p>Une page plus remplie avec les bonnes affiches dans le bon ordre.</p>
+</div>
+<div class="row g-4">
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/5KCVkau1HEl7ZzfPsKAPM0sMiKc.jpg" alt="Interstellar"><div class="media-card-body"><h3>Interstellar</h3><p>Un grand voyage spatial pour sauver l'humanité.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg" alt="Inception"><div class="media-card-body"><h3>Inception</h3><p>Un thriller original autour des rêves et de l'esprit.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg" alt="Dune"><div class="media-card-body"><h3>Dune</h3><p>Une grande aventure futuriste sur une planète désertique.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/8c4a8kE7PizaGQQnditMmI1xbRp.jpg" alt="Oppenheimer"><div class="media-card-body"><h3>Oppenheimer</h3><p>Le portrait d'un scientifique au cœur d'un tournant historique.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg" alt="Avatar : La Voie de l'eau"><div class="media-card-body"><h3>Avatar : La Voie de l'eau</h3><p>Un monde spectaculaire entre nature et technologie.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg" alt="Matrix"><div class="media-card-body"><h3>Matrix</h3><p>Un classique de science-fiction sur la réalité virtuelle.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg" alt="Tenet"><div class="media-card-body"><h3>Tenet</h3><p>Une mission complexe avec une gestion du temps originale.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" alt="Joker"><div class="media-card-body"><h3>Joker</h3><p>Un personnage marquant dans une ambiance sombre et forte.</p></div></div></div>
+</div>
+
+          </div>
+        </main>
+      </div>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    </body>
+    </html>

@@ -1,41 +1,82 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NetStream - Séries</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <nav class="navbar navbar-expand-md mobile-navbar d-md-none"><div class="container-fluid"><a class="navbar-brand" href="index.html">NetStream</a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu"><span class="navbar-toggler-icon"></span></button></div></nav>
-  <div class="collapse mobile-menu d-md-none" id="mobileMenu"><div class="p-3"><a class="nav-link" href="index.html">Accueil</a><a class="nav-link" href="films.html">Films</a><a class="nav-link active" href="series.html">Séries</a><a class="nav-link" href="contact.html">Contact</a></div></div>
-
-  <div class="container-fluid"><div class="row g-0">
-    <div class="col-md-3 col-lg-2 sidebar d-none d-md-flex flex-column p-3">
-      <div class="logo mb-4">NetStream</div>
-      <nav class="nav flex-column mb-4">
-        <a class="nav-link" href="index.html"><i class="bi bi-house me-2"></i>Accueil</a>
-        <a class="nav-link" href="films.html"><i class="bi bi-film me-2"></i>Films</a>
-        <a class="nav-link active" href="series.html"><i class="bi bi-tv me-2"></i>Séries</a>
-        <a class="nav-link" href="contact.html"><i class="bi bi-envelope me-2"></i>Contact</a>
-      </nav>
-      <div class="mt-auto footer-side">© 2026 NetStream</div>
-    </div>
-
-    <div class="col-12 col-md-9 col-lg-10 main-content">
-      <h1 class="h3 mb-4">Séries</h1>
-      <div class="row g-4">
-        <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100"><img src="https://image.tmdb.org/t/p/w500/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg" class="card-img-top" alt="Breaking Bad"><div class="card-body"><h5 class="card-title">Breaking Bad</h5><p class="card-text">2008 • Drame</p></div></div></div>
-        <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100"><img src="https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg" class="card-img-top" alt="Stranger Things"><div class="card-body"><h5 class="card-title">Stranger Things</h5><p class="card-text">2016 • Fantastique</p></div></div></div>
-        <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100"><img src="https://image.tmdb.org/t/p/w500/7vjaCdMw15FEbXyLQTVa04URsPm.jpg" class="card-img-top" alt="The Witcher"><div class="card-body"><h5 class="card-title">The Witcher</h5><p class="card-text">2019 • Fantastique</p></div></div></div>
-        <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100"><img src="https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg" class="card-img-top" alt="Wednesday"><div class="card-body"><h5 class="card-title">Wednesday</h5><p class="card-text">2022 • Mystère</p></div></div></div>
-        <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100"><img src="https://image.tmdb.org/t/p/w500/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg" class="card-img-top" alt="Peaky Blinders"><div class="card-body"><h5 class="card-title">Peaky Blinders</h5><p class="card-text">2013 • Historique</p></div></div></div>
-        <div class="col-12 col-sm-6 col-lg-4"><div class="card h-100"><img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg" class="card-img-top" alt="The Last of Us"><div class="card-body"><h5 class="card-title">The Last of Us</h5><p class="card-text">2023 • Drame</p></div></div></div>
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>NetStream - Séries</title>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+      <div class="mobile-topbar d-lg-none">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+          <a href="index.html" class="brand">NetStream</a>
+          <button class="btn btn-danger" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
       </div>
-    </div>
-  </div></div>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+
+      <div class="offcanvas offcanvas-start bg-black text-white d-lg-none" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header border-bottom border-secondary">
+          <h5 class="offcanvas-title brand m-0">NetStream</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+          <nav class="menu-links">
+            <a href="index.html" class=""><i class="bi bi-house-door"></i> Accueil</a>
+            <a href="films.html" class=""><i class="bi bi-film"></i> Films</a>
+            <a href="series.html" class="active"><i class="bi bi-tv"></i> Séries</a>
+            <a href="abonnements.html" class=""><i class="bi bi-credit-card"></i> Abonnements</a>
+            <a href="paiement.html" class=""><i class="bi bi-wallet2"></i> Paiement</a>
+            <a href="contact.html" class=""><i class="bi bi-envelope"></i> Contact</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="site-layout">
+        <aside class="sidebar d-none d-lg-flex">
+          <div>
+            <a href="index.html" class="brand brand-desktop">NetStream</a>
+            <nav class="menu-links mt-4">
+              <a href="index.html" class=""><i class="bi bi-house-door"></i> Accueil</a>
+            <a href="films.html" class=""><i class="bi bi-film"></i> Films</a>
+            <a href="series.html" class="active"><i class="bi bi-tv"></i> Séries</a>
+            <a href="abonnements.html" class=""><i class="bi bi-credit-card"></i> Abonnements</a>
+            <a href="paiement.html" class=""><i class="bi bi-wallet2"></i> Paiement</a>
+            <a href="contact.html" class=""><i class="bi bi-envelope"></i> Contact</a>
+            </nav>
+          </div>
+          <div class="sidebar-card">
+            <h6 class="mb-2">Navigation</h6>
+            <p class="small text-light-emphasis mb-0">Site enrichi avec une animation de sélection et une page de paiement.</p>
+          </div>
+        </aside>
+
+        <main class="content-area">
+          <div class="container-fluid">
+
+<div class="section-head mb-4">
+  <h1>Séries</h1>
+  <p>Une sélection claire avec les bonnes images et sans fautes.</p>
+</div>
+<div class="row g-4">
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg" alt="Breaking Bad"><div class="media-card-body"><h3>Breaking Bad</h3><p>Une série culte avec une évolution marquante du personnage principal.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg" alt="Stranger Things"><div class="media-card-body"><h3>Stranger Things</h3><p>Une aventure fantastique avec des amis et des événements étranges.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/7WUHnWGx5OO145IRxPDUkQSh4C7.jpg" alt="Dark"><div class="media-card-body"><h3>Dark</h3><p>Une intrigue complexe autour du temps et de plusieurs familles.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg" alt="Wednesday"><div class="media-card-body"><h3>Wednesday</h3><p>Une héroïne sombre dans un univers original et mystérieux.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg" alt="Peaky Blinders"><div class="media-card-body"><h3>Peaky Blinders</h3><p>Une famille puissante dans une ambiance historique forte.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg" alt="The Last of Us"><div class="media-card-body"><h3>The Last of Us</h3><p>Un monde difficile où deux personnages doivent avancer ensemble.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/7vjaCdMw15FEbXyLQTVa04URsPm.jpg" alt="The Witcher"><div class="media-card-body"><h3>The Witcher</h3><p>Un univers fantastique avec magie, monstres et destinée.</p></div></div></div>
+  <div class="col-12 col-sm-6 col-lg-4 col-xxl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg" alt="Le Jeu de la dame"><div class="media-card-body"><h3>Le Jeu de la dame</h3><p>Une progression remarquable dans le monde des échecs.</p></div></div></div>
+</div>
+
+          </div>
+        </main>
+      </div>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    </body>
+    </html>
