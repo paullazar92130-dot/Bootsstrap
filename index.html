@@ -1,82 +1,86 @@
-    <!DOCTYPE html>
-    <html lang="fr">
-    <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>NetStream - Accueil</title>
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-      <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-      <div class="mobile-topbar d-lg-none">
-        <div class="container-fluid d-flex justify-content-between align-items-center">
-          <a href="index.html" class="brand">NetStream</a>
-          <button class="btn btn-danger" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
-            <i class="bi bi-list"></i>
-          </button>
-        </div>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NetStream - Accueil</title>
+  <link rel="icon" type="image/png" href="image_2026-03-13_090852070-removebg-preview.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="mobile-topbar d-lg-none">
+    <div class="container-fluid d-flex justify-content-between align-items-center gap-2">
+      <a href="index.html" class="brand"><img src="image_2026-03-13_090852070-removebg-preview.png" alt="Logo NetStream" class="brand-logo"><span class="brand-text">NetStream</span></a>
+      <div class="mobile-actions d-flex align-items-center gap-2">
+        <button class="btn btn-theme" id="themeToggleMobile" type="button"><i class="bi bi-moon-stars-fill"></i></button>
+        <a href="connexion.html" class="btn btn-danger top-login-btn-mobile">Connexion</a>
+        <button class="btn btn-danger" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"><i class="bi bi-list"></i></button>
       </div>
+    </div>
+  </div>
+  <a href="connexion.html" class="btn btn-danger top-login-btn d-none d-lg-inline-flex">Connexion</a>
 
-      <div class="offcanvas offcanvas-start bg-black text-white d-lg-none" tabindex="-1" id="mobileMenu">
-        <div class="offcanvas-header border-bottom border-secondary">
-          <h5 class="offcanvas-title brand m-0">NetStream</h5>
-          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+  <div class="offcanvas offcanvas-start offcanvas-custom d-lg-none" tabindex="-1" id="mobileMenu">
+    <div class="offcanvas-header border-bottom border-secondary">
+      <h5 class="offcanvas-title brand m-0"><img src="image_2026-03-13_090852070-removebg-preview.png" alt="Logo NetStream" class="brand-logo"><span class="brand-text">NetStream</span></h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <nav class="menu-links">
+        <a href="index.html" class="active"><i class="bi bi-house-door"></i> Accueil</a>
+        <a href="films.html"><i class="bi bi-film"></i> Films</a>
+        <a href="series.html"><i class="bi bi-tv"></i> Séries</a>
+        <a href="abonnements.html"><i class="bi bi-credit-card"></i> Abonnements</a>
+        <a href="paiement.html"><i class="bi bi-wallet2"></i> Paiement</a>
+        <a href="contact.html"><i class="bi bi-envelope"></i> Contact</a>
+        <a href="connexion.html"><i class="bi bi-person-circle"></i> Connexion</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="site-layout">
+    <aside class="sidebar d-none d-lg-flex">
+      <div>
+        <div class="d-flex justify-content-between align-items-center gap-2">
+          <a href="index.html" class="brand brand-desktop"><img src="image_2026-03-13_090852070-removebg-preview.png" alt="Logo NetStream" class="brand-logo"><span class="brand-text">NetStream</span></a>
+          <button class="btn btn-theme" id="themeToggleDesktop" type="button"><i class="bi bi-moon-stars-fill"></i></button>
         </div>
-        <div class="offcanvas-body">
-          <nav class="menu-links">
-            <a href="index.html" class="active"><i class="bi bi-house-door"></i> Accueil</a>
-            <a href="films.html" class=""><i class="bi bi-film"></i> Films</a>
-            <a href="series.html" class=""><i class="bi bi-tv"></i> Séries</a>
-            <a href="abonnements.html" class=""><i class="bi bi-credit-card"></i> Abonnements</a>
-            <a href="paiement.html" class=""><i class="bi bi-wallet2"></i> Paiement</a>
-            <a href="contact.html" class=""><i class="bi bi-envelope"></i> Contact</a>
-          </nav>
-        </div>
+        <nav class="menu-links mt-4">
+          <a href="index.html" class="active"><i class="bi bi-house-door"></i> Accueil</a>
+          <a href="films.html"><i class="bi bi-film"></i> Films</a>
+          <a href="series.html"><i class="bi bi-tv"></i> Séries</a>
+          <a href="abonnements.html"><i class="bi bi-credit-card"></i> Abonnements</a>
+          <a href="paiement.html"><i class="bi bi-wallet2"></i> Paiement</a>
+          <a href="contact.html"><i class="bi bi-envelope"></i> Contact</a>
+        </nav>
       </div>
+      <div class="sidebar-card">
+        <h6 class="mb-2">Navigation</h6>
+        <p class="small text-light-emphasis mb-0">Cliquez sur un film ou une série pour voir sa bande-annonce.</p>
+      </div>
+    </aside>
 
-      <div class="site-layout">
-        <aside class="sidebar d-none d-lg-flex">
-          <div>
-            <a href="index.html" class="brand brand-desktop">NetStream</a>
-            <nav class="menu-links mt-4">
-              <a href="index.html" class="active"><i class="bi bi-house-door"></i> Accueil</a>
-            <a href="films.html" class=""><i class="bi bi-film"></i> Films</a>
-            <a href="series.html" class=""><i class="bi bi-tv"></i> Séries</a>
-            <a href="abonnements.html" class=""><i class="bi bi-credit-card"></i> Abonnements</a>
-            <a href="paiement.html" class=""><i class="bi bi-wallet2"></i> Paiement</a>
-            <a href="contact.html" class=""><i class="bi bi-envelope"></i> Contact</a>
-            </nav>
-          </div>
-          <div class="sidebar-card">
-            <h6 class="mb-2">Navigation</h6>
-            <p class="small text-light-emphasis mb-0">Site enrichi avec une animation de sélection et une page de paiement.</p>
-          </div>
-        </aside>
-
-        <main class="content-area">
-          <div class="container-fluid">
+    <main class="content-area">
+      <div class="container-fluid">
 
 <section class="hero-box mb-4">
   <div class="row align-items-center g-4">
     <div class="col-12 col-xl-7">
       <span class="badge text-bg-danger mb-3">Plateforme de streaming</span>
-      <h1 class="display-5 fw-bold">Un site complet avec abonnements et paiement</h1>
-      <p class="lead">
-        Découvrez une plateforme moderne avec plusieurs pages, un affichage responsive
-        et une navigation simple sur mobile comme sur ordinateur.
-      </p>
+      <h1 class="display-5 fw-bold">Un site complet avec mode jour et nuit</h1>
+      <p class="lead">Découvrez une plateforme moderne avec plusieurs pages, un affichage responsive, un changement de thème et une page dédiée aux bandes-annonces.</p>
       <div class="d-flex flex-wrap gap-2">
         <a href="films.html" class="btn btn-danger">Voir les films</a>
         <a href="series.html" class="btn btn-outline-light">Voir les séries</a>
-        <a href="abonnements.html" class="btn btn-outline-danger">Voir les abonnements</a>
       </div>
     </div>
     <div class="col-12 col-xl-5">
       <div class="hero-stats">
         <div class="stat-item"><i class="bi bi-film"></i><div><strong>500+</strong><span>Films</span></div></div>
         <div class="stat-item"><i class="bi bi-tv"></i><div><strong>180+</strong><span>Séries</span></div></div>
-        <div class="stat-item"><i class="bi bi-wallet2"></i><div><strong>1</strong><span>Page de paiement</span></div></div>
+        <div class="stat-item"><i class="bi bi-circle-half"></i><div><strong>2</strong><span>Modes d'affichage</span></div></div>
       </div>
     </div>
   </div>
@@ -85,21 +89,117 @@
 <section class="mb-4">
   <div class="section-head">
     <h2>À la une</h2>
-    <p>Les contenus les plus populaires du moment.</p>
+    <p>Films, séries et nouveautés du site.</p>
   </div>
   <div class="row g-4">
-    <div class="col-12 col-sm-6 col-xl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/5KCVkau1HEl7ZzfPsKAPM0sMiKc.jpg" alt="Interstellar"><div class="media-card-body"><h3>Interstellar</h3><p>Un grand classique de science-fiction à redécouvrir.</p></div></div></div>
-    <div class="col-12 col-sm-6 col-xl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" alt="Joker"><div class="media-card-body"><h3>Joker</h3><p>Un personnage intense dans une ambiance marquante.</p></div></div></div>
-    <div class="col-12 col-sm-6 col-xl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg" alt="Stranger Things"><div class="media-card-body"><h3>Stranger Things</h3><p>Une série populaire entre mystère et aventure.</p></div></div></div>
-    <div class="col-12 col-sm-6 col-xl-3"><div class="media-card"><img src="https://image.tmdb.org/t/p/w500/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg" alt="Peaky Blinders"><div class="media-card-body"><h3>Peaky Blinders</h3><p>Une série historique forte et élégante.</p></div></div></div>
+    <div class="col-12 col-sm-6 col-xl-3">
+      <a class="media-link" href="trailer.html?id=interstellar">
+        <div class="media-card">
+          <img src="https://image.tmdb.org/t/p/w500/5KCVkau1HEl7ZzfPsKAPM0sMiKc.jpg" alt="Interstellar">
+          <div class="media-card-body">
+            <h3>Interstellar</h3>
+            <p>Un grand classique de science-fiction à redécouvrir.</p>
+            <span class="media-card-cta">Voir la bande-annonce</span>
+          </div>
+        </div>
+      </a>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-3">
+      <a class="media-link" href="trailer.html?id=joker">
+        <div class="media-card">
+          <img src="https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" alt="Joker">
+          <div class="media-card-body">
+            <h3>Joker</h3>
+            <p>Un personnage intense dans une ambiance marquante.</p>
+            <span class="media-card-cta">Voir la bande-annonce</span>
+          </div>
+        </div>
+      </a>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-3">
+      <a class="media-link" href="trailer.html?id=stranger-things">
+        <div class="media-card">
+          <img src="https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg" alt="Stranger Things">
+          <div class="media-card-body">
+            <h3>Stranger Things</h3>
+            <p>Une série populaire entre mystère et aventure.</p>
+            <span class="media-card-cta">Voir la bande-annonce</span>
+          </div>
+        </div>
+      </a>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-3">
+      <a class="media-link" href="trailer.html?id=peaky-blinders">
+        <div class="media-card">
+          <img src="https://image.tmdb.org/t/p/w500/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg" alt="Peaky Blinders">
+          <div class="media-card-body">
+            <h3>Peaky Blinders</h3>
+            <p>Une série historique forte et élégante.</p>
+            <span class="media-card-cta">Voir la bande-annonce</span>
+          </div>
+        </div>
+      </a>
+    </div>
   </div>
 </section>
 
-          </div>
-        </main>
+<section class="row g-4">
+  <div class="col-12 col-xl-7">
+    <div class="info-panel">
+      <h2 class="h4">Nouveautés ajoutées</h2>
+      <p>Le site contient maintenant un mode jour / nuit sur toutes les pages, une page dédiée aux bandes-annonces et des titres corrigés pour les films et les séries.</p>
+      <div class="row g-3 mt-1">
+        <div class="col-12 col-sm-6"><div class="small-box"><i class="bi bi-sun"></i> Mode jour</div></div>
+        <div class="col-12 col-sm-6"><div class="small-box"><i class="bi bi-moon-stars"></i> Mode nuit</div></div>
+        <div class="col-12 col-sm-6"><div class="small-box"><i class="bi bi-play-btn"></i> Bandes-annonces</div></div>
+        <div class="col-12 col-sm-6"><div class="small-box"><i class="bi bi-check-circle"></i> Titres corrigés</div></div>
       </div>
+    </div>
+  </div>
+  <div class="col-12 col-xl-5">
+    <div class="info-panel">
+      <h2 class="h4">Accès rapide</h2>
+      <div class="faq-item"><h3>Films</h3><p>Une page avec les bonnes affiches et les bons noms.</p></div>
+      <div class="faq-item"><h3>Séries</h3><p>Une sélection propre avec les bons visuels.</p></div>
+      <div class="faq-item"><h3>Bandes-annonces</h3><p>Chaque carte redirige vers la bande-annonce correspondante.</p></div>
+    </div>
+  </div>
+</section>
 
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+      </div>
+    </main>
+  </div>
 
-    </body>
-    </html>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+  (function(){
+    const body = document.body;
+    const storageKey = "netstream-theme";
+    const desktopBtn = document.getElementById("themeToggleDesktop");
+    const mobileBtn = document.getElementById("themeToggleMobile");
+
+    function applyTheme(theme){
+      if(theme === "light") body.classList.add("light-mode");
+      else body.classList.remove("light-mode");
+
+      const icon = body.classList.contains("light-mode") ? "bi-sun-fill" : "bi-moon-stars-fill";
+      [desktopBtn, mobileBtn].forEach(function(btn){
+        if(btn) btn.innerHTML = '<i class="bi ' + icon + '"></i>';
+      });
+    }
+
+    applyTheme(localStorage.getItem(storageKey) || "dark");
+    [desktopBtn, mobileBtn].forEach(function(btn){
+      if(btn){
+        btn.addEventListener("click", function(){
+          const nextTheme = body.classList.contains("light-mode") ? "dark" : "light";
+          localStorage.setItem(storageKey, nextTheme);
+          applyTheme(nextTheme);
+        });
+      }
+    });
+  })();
+  </script>
+
+</body>
+</html>

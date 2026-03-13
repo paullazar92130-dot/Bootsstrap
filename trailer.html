@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NetStream - Bande-annonce</title>
+  <link rel="icon" type="image/png" href="image_2026-03-13_090852070-removebg-preview.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="mobile-topbar d-lg-none">
+    <div class="container-fluid d-flex justify-content-between align-items-center gap-2">
+      <a href="index.html" class="brand"><img src="image_2026-03-13_090852070-removebg-preview.png" alt="Logo NetStream" class="brand-logo"><span class="brand-text">NetStream</span></a>
+      <div class="mobile-actions d-flex align-items-center gap-2">
+        <button class="btn btn-theme" id="themeToggleMobile" type="button"><i class="bi bi-moon-stars-fill"></i></button>
+        <a href="connexion.html" class="btn btn-danger top-login-btn-mobile">Connexion</a>
+        <button class="btn btn-danger" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"><i class="bi bi-list"></i></button>
+      </div>
+    </div>
+  </div>
+  <a href="connexion.html" class="btn btn-danger top-login-btn d-none d-lg-inline-flex">Connexion</a>
+
+  <div class="offcanvas offcanvas-start offcanvas-custom d-lg-none" tabindex="-1" id="mobileMenu">
+    <div class="offcanvas-header border-bottom border-secondary">
+      <h5 class="offcanvas-title brand m-0"><img src="image_2026-03-13_090852070-removebg-preview.png" alt="Logo NetStream" class="brand-logo"><span class="brand-text">NetStream</span></h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <nav class="menu-links">
+        <a href="index.html"><i class="bi bi-house-door"></i> Accueil</a>
+        <a href="films.html"><i class="bi bi-film"></i> Films</a>
+        <a href="series.html"><i class="bi bi-tv"></i> Séries</a>
+        <a href="abonnements.html"><i class="bi bi-credit-card"></i> Abonnements</a>
+        <a href="paiement.html"><i class="bi bi-wallet2"></i> Paiement</a>
+        <a href="contact.html"><i class="bi bi-envelope"></i> Contact</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="site-layout">
+    <aside class="sidebar d-none d-lg-flex">
+      <div>
+        <div class="d-flex justify-content-between align-items-center gap-2">
+          <a href="index.html" class="brand brand-desktop"><img src="image_2026-03-13_090852070-removebg-preview.png" alt="Logo NetStream" class="brand-logo"><span class="brand-text">NetStream</span></a>
+          <button class="btn btn-theme" id="themeToggleDesktop" type="button"><i class="bi bi-moon-stars-fill"></i></button>
+        </div>
+        <nav class="menu-links mt-4">
+          <a href="index.html"><i class="bi bi-house-door"></i> Accueil</a>
+          <a href="films.html"><i class="bi bi-film"></i> Films</a>
+          <a href="series.html"><i class="bi bi-tv"></i> Séries</a>
+          <a href="abonnements.html"><i class="bi bi-credit-card"></i> Abonnements</a>
+          <a href="paiement.html"><i class="bi bi-wallet2"></i> Paiement</a>
+          <a href="contact.html"><i class="bi bi-envelope"></i> Contact</a>
+        </nav>
+      </div>
+      <div class="sidebar-card">
+        <h6 class="mb-2">Navigation</h6>
+        <p class="small text-light-emphasis mb-0">Une page dédiée s'ouvre pour chaque film et chaque série.</p>
+      </div>
+    </aside>
+
+    <main class="content-area">
+      <div class="container-fluid">
+        <section class="hero-box trailer-hero">
+          <div class="row g-4 align-items-center">
+            <div class="col-12 col-lg-4">
+              <img id="posterImage" src="" alt="" class="img-fluid rounded-4">
+            </div>
+            <div class="col-12 col-lg-8">
+              <span class="badge text-bg-danger mb-3" id="mediaType">Bande-annonce</span>
+              <h1 class="mb-3" id="mediaTitle">Chargement...</h1>
+              <p class="lead mb-4" id="mediaDescription">Préparation de la bande-annonce...</p>
+              <div class="d-flex flex-wrap gap-2 trailer-actions">
+                <a href="films.html" class="btn btn-outline-light">Retour aux films</a>
+                <a href="series.html" class="btn btn-outline-light">Retour aux séries</a>
+                <a href="bandes-annonces.html" class="btn btn-danger">Toutes les bandes-annonces</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="mt-4">
+          <div class="info-panel trailer-panel">
+            <div class="ratio ratio-16x9 trailer-frame">
+              <iframe id="trailerFrame" src="" title="Bande-annonce" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+  (function(){
+    const body = document.body;
+    const storageKey = "netstream-theme";
+    const desktopBtn = document.getElementById("themeToggleDesktop");
+    const mobileBtn = document.getElementById("themeToggleMobile");
+
+    function applyTheme(theme){
+      if(theme === "light") body.classList.add("light-mode");
+      else body.classList.remove("light-mode");
+
+      const icon = body.classList.contains("light-mode") ? "bi-sun-fill" : "bi-moon-stars-fill";
+      [desktopBtn, mobileBtn].forEach(function(btn){
+        if(btn) btn.innerHTML = '<i class="bi ' + icon + '"></i>';
+      });
+    }
+
+    applyTheme(localStorage.getItem(storageKey) || "dark");
+    [desktopBtn, mobileBtn].forEach(function(btn){
+      if(btn){
+        btn.addEventListener("click", function(){
+          const nextTheme = body.classList.contains("light-mode") ? "dark" : "light";
+          localStorage.setItem(storageKey, nextTheme);
+          applyTheme(nextTheme);
+        });
+      }
+    });
+  })();
+  </script>
+  <script>
+  const trailers = {
+    "interstellar": {
+      title: "Interstellar",
+      type: "Film",
+      description: "Un grand voyage spatial pour sauver l'humanité.",
+      poster: "https://image.tmdb.org/t/p/w500/5KCVkau1HEl7ZzfPsKAPM0sMiKc.jpg",
+      embed: "https://www.youtube.com/embed/zSWdZVtXT7E"
+    },
+    "joker": {
+      title: "Joker",
+      type: "Film",
+      description: "Le portrait d'un personnage brisé dans une ville en tension.",
+      poster: "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+      embed: "https://www.youtube.com/embed/zAGVQLHvwOY"
+    },
+    "inception": {
+      title: "Inception",
+      type: "Film",
+      description: "Un thriller autour des rêves, des idées et de la manipulation mentale.",
+      poster: "https://image.tmdb.org/t/p/w500/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg",
+      embed: "https://www.youtube.com/embed/YoHD9XEInc0"
+    },
+    "dune": {
+      title: "Dune",
+      type: "Film",
+      description: "Une fresque de science-fiction sur une planète au destin décisif.",
+      poster: "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg",
+      embed: "https://www.youtube.com/embed/8g18jFHCLXk"
+    },
+    "matrix-resurrections": {
+      title: "Matrix Resurrections",
+      type: "Film",
+      description: "Le retour dans la Matrice avec Neo et Trinity.",
+      poster: "https://image.tmdb.org/t/p/w500/8c4a8kE7PizaGQQnditMmI1xbRp.jpg",
+      embed: "https://www.youtube.com/embed/9ix7TUGVYIo"
+    },
+    "avatar-the-way-of-water": {
+      title: "Avatar : La Voie de l'eau",
+      type: "Film",
+      description: "Une nouvelle aventure spectaculaire sur Pandora.",
+      poster: "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+      embed: "https://www.youtube.com/embed/d9MyW72ELq0"
+    },
+    "matrix": {
+      title: "Matrix",
+      type: "Film",
+      description: "Un classique de science-fiction sur la réalité et l'illusion.",
+      poster: "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
+      embed: "https://www.youtube.com/embed/vKQi3bBA1y8"
+    },
+    "tenet": {
+      title: "Tenet",
+      type: "Film",
+      description: "Une mission temporelle où chaque seconde compte.",
+      poster: "https://image.tmdb.org/t/p/w500/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg",
+      embed: "https://www.youtube.com/embed/L3pk_TBkihU"
+    },
+    "breaking-bad": {
+      title: "Breaking Bad",
+      type: "Série",
+      description: "La chute et l'ascension d'un professeur de chimie devenu criminel.",
+      poster: "https://image.tmdb.org/t/p/w500/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg",
+      embed: "https://www.youtube.com/embed/HhesaQXLuRY"
+    },
+    "stranger-things": {
+      title: "Stranger Things",
+      type: "Série",
+      description: "Une aventure surnaturelle entre amitié, mystère et créatures étranges.",
+      poster: "https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
+      embed: "https://www.youtube.com/embed/b9EkMc79ZSU"
+    },
+    "dark": {
+      title: "Dark",
+      type: "Série",
+      description: "Une série allemande intense autour des secrets de famille et du temps.",
+      poster: "https://image.tmdb.org/t/p/w500/7WUHnWGx5OO145IRxPDUkQSh4C7.jpg",
+      embed: "https://www.youtube.com/embed/ESEUoa-mz2c"
+    },
+    "wednesday": {
+      title: "Wednesday",
+      type: "Série",
+      description: "Mercredi Addams enquête dans une académie pleine de mystères.",
+      poster: "https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg",
+      embed: "https://www.youtube.com/embed/Q73UhUTs6y0"
+    },
+    "peaky-blinders": {
+      title: "Peaky Blinders",
+      type: "Série",
+      description: "Une saga criminelle élégante dans l'Angleterre de l'après-guerre.",
+      poster: "https://image.tmdb.org/t/p/w500/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
+      embed: "https://www.youtube.com/embed/oVzVdvGIC7U"
+    },
+    "the-last-of-us": {
+      title: "The Last of Us",
+      type: "Série",
+      description: "Un voyage bouleversant dans un monde détruit par une pandémie.",
+      poster: "https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg",
+      embed: "https://www.youtube.com/embed/uLtkt8BonwM"
+    },
+    "the-witcher": {
+      title: "The Witcher",
+      type: "Série",
+      description: "Monstres, magie et destinée dans un monde fantastique brutal.",
+      poster: "https://image.tmdb.org/t/p/w500/7vjaCdMw15FEbXyLQTVa04URsPm.jpg",
+      embed: "https://www.youtube.com/embed/ndl1W4ltcmg"
+    },
+    "le-jeu-de-la-dame": {
+      title: "Le Jeu de la dame",
+      type: "Série",
+      description: "L'ascension d'une prodige des échecs face à ses démons.",
+      poster: "https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg",
+      embed: "https://www.youtube.com/embed/CDrieqwSdgI"
+    }
+  };
+
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get("id");
+  const media = trailers[id] || trailers["interstellar"];
+
+  document.title = "NetStream - " + media.title;
+  document.getElementById("mediaTitle").textContent = media.title;
+  document.getElementById("mediaDescription").textContent = media.description;
+  document.getElementById("mediaType").textContent = media.type;
+  document.getElementById("posterImage").src = media.poster;
+  document.getElementById("posterImage").alt = media.title;
+  document.getElementById("trailerFrame").src = media.embed;
+  document.getElementById("trailerFrame").title = "Bande-annonce " + media.title;
+  </script>
+</body>
+</html>
